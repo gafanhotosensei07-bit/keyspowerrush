@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Power Rosh License Panel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Power Rosh License Manager</h1>
+
+<div class="card">
+
+<input id="email" placeholder="Cliente email">
+
+<button onclick="createKey()">Gerar Key</button>
+
+</div>
+
+<div class="card">
+
+<h2>Licenças</h2>
+
+<table>
+<thead>
+<tr>
+<th>Email</th>
+<th>Key</th>
+<th>Status</th>
+<th>Ação</th>
+</tr>
+</thead>
+
+<tbody id="list"></tbody>
+
+</table>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
